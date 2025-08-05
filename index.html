@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Blog</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <h1>My Personal Blog</h1>
+  </header>
+
+  <!-- Filter Section -->
+  <section class="filter-section">
+    <input type="text" id="searchInput" placeholder="Search by title..." />
+    <select id="categoryFilter">
+      <option value="All">All</option>
+      <option value="Tech">Tech</option>
+      <option value="Travel">Travel</option>
+      <option value="Food">Food</option>
+    </select>
+  </section>
+
+  <!-- Blog Posts -->
+  <main id="postsContainer" class="post-grid">
+    <!-- Blog cards will be inserted by JS -->
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
